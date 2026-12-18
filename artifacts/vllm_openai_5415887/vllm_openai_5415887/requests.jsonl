@@ -1,0 +1,46 @@
+{"phase": "warmup", "index": 0, "ok": true, "latency_ms": 35214.156260713935, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 161}
+{"phase": "serial", "index": 0, "ok": true, "latency_ms": 174.730921164155, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 161}
+{"phase": "serial", "index": 1, "ok": true, "latency_ms": 173.42528887093067, "prompt_tokens": 38, "completion_tokens": 64, "total_tokens": 102, "response_chars": 360}
+{"phase": "serial", "index": 2, "ok": true, "latency_ms": 158.62165950238705, "prompt_tokens": 46, "completion_tokens": 57, "total_tokens": 103, "response_chars": 107}
+{"phase": "serial", "index": 3, "ok": true, "latency_ms": 174.88113790750504, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 366}
+{"phase": "serial", "index": 4, "ok": true, "latency_ms": 174.7958306223154, "prompt_tokens": 44, "completion_tokens": 64, "total_tokens": 108, "response_chars": 119}
+{"phase": "serial", "index": 5, "ok": true, "latency_ms": 174.63082075119019, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 161}
+{"phase": "serial", "index": 6, "ok": true, "latency_ms": 175.9690772742033, "prompt_tokens": 38, "completion_tokens": 64, "total_tokens": 102, "response_chars": 360}
+{"phase": "serial", "index": 7, "ok": true, "latency_ms": 158.82684290409088, "prompt_tokens": 46, "completion_tokens": 57, "total_tokens": 103, "response_chars": 107}
+{"phase": "serial", "index": 8, "ok": true, "latency_ms": 174.777802079916, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 366}
+{"phase": "serial", "index": 9, "ok": true, "latency_ms": 174.17230270802975, "prompt_tokens": 44, "completion_tokens": 64, "total_tokens": 108, "response_chars": 119}
+{"phase": "serial", "index": 10, "ok": true, "latency_ms": 174.61959272623062, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 161}
+{"phase": "serial", "index": 11, "ok": true, "latency_ms": 174.13652874529362, "prompt_tokens": 38, "completion_tokens": 64, "total_tokens": 102, "response_chars": 360}
+{"phase": "serial", "index": 12, "ok": true, "latency_ms": 156.80785849690437, "prompt_tokens": 46, "completion_tokens": 57, "total_tokens": 103, "response_chars": 107}
+{"phase": "serial", "index": 13, "ok": true, "latency_ms": 174.79892633855343, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 366}
+{"phase": "serial", "index": 14, "ok": true, "latency_ms": 174.46844093501568, "prompt_tokens": 44, "completion_tokens": 64, "total_tokens": 108, "response_chars": 119}
+{"phase": "serial", "index": 15, "ok": true, "latency_ms": 173.51576313376427, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 161}
+{"phase": "serial", "index": 16, "ok": true, "latency_ms": 173.94665256142616, "prompt_tokens": 38, "completion_tokens": 64, "total_tokens": 102, "response_chars": 360}
+{"phase": "serial", "index": 17, "ok": true, "latency_ms": 156.49454109370708, "prompt_tokens": 46, "completion_tokens": 57, "total_tokens": 103, "response_chars": 107}
+{"phase": "serial", "index": 18, "ok": true, "latency_ms": 174.04553852975368, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 366}
+{"phase": "serial", "index": 19, "ok": true, "latency_ms": 173.69623854756355, "prompt_tokens": 44, "completion_tokens": 64, "total_tokens": 108, "response_chars": 119}
+{"phase": "concurrent_1", "index": 0, "ok": true, "latency_ms": 216.92304871976376, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 161}
+{"phase": "concurrent_1", "index": 1, "ok": true, "latency_ms": 214.50480073690414, "prompt_tokens": 38, "completion_tokens": 64, "total_tokens": 102, "response_chars": 360}
+{"phase": "concurrent_1", "index": 2, "ok": true, "latency_ms": 193.58784332871437, "prompt_tokens": 46, "completion_tokens": 57, "total_tokens": 103, "response_chars": 107}
+{"phase": "concurrent_1", "index": 3, "ok": true, "latency_ms": 213.6586643755436, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 352}
+{"phase": "concurrent_1", "index": 4, "ok": true, "latency_ms": 213.29214610159397, "prompt_tokens": 44, "completion_tokens": 64, "total_tokens": 108, "response_chars": 119}
+{"phase": "concurrent_2", "index": 5, "ok": true, "latency_ms": 213.99581246078014, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 161}
+{"phase": "concurrent_2", "index": 6, "ok": true, "latency_ms": 213.45977671444416, "prompt_tokens": 38, "completion_tokens": 64, "total_tokens": 102, "response_chars": 360}
+{"phase": "concurrent_2", "index": 7, "ok": true, "latency_ms": 192.13157705962658, "prompt_tokens": 46, "completion_tokens": 57, "total_tokens": 103, "response_chars": 107}
+{"phase": "concurrent_2", "index": 8, "ok": true, "latency_ms": 212.58430741727352, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 352}
+{"phase": "concurrent_2", "index": 9, "ok": true, "latency_ms": 210.6079775840044, "prompt_tokens": 44, "completion_tokens": 64, "total_tokens": 108, "response_chars": 119}
+{"phase": "concurrent_3", "index": 10, "ok": true, "latency_ms": 215.91328084468842, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 161}
+{"phase": "concurrent_3", "index": 11, "ok": true, "latency_ms": 215.97339399158955, "prompt_tokens": 38, "completion_tokens": 64, "total_tokens": 102, "response_chars": 360}
+{"phase": "concurrent_3", "index": 12, "ok": true, "latency_ms": 194.46574337780476, "prompt_tokens": 46, "completion_tokens": 57, "total_tokens": 103, "response_chars": 107}
+{"phase": "concurrent_3", "index": 13, "ok": true, "latency_ms": 214.16068077087402, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 352}
+{"phase": "concurrent_3", "index": 14, "ok": true, "latency_ms": 212.73138746619225, "prompt_tokens": 44, "completion_tokens": 64, "total_tokens": 108, "response_chars": 119}
+{"phase": "concurrent_4", "index": 15, "ok": true, "latency_ms": 216.68762527406216, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 161}
+{"phase": "concurrent_4", "index": 16, "ok": true, "latency_ms": 214.76566791534424, "prompt_tokens": 38, "completion_tokens": 64, "total_tokens": 102, "response_chars": 360}
+{"phase": "concurrent_4", "index": 17, "ok": true, "latency_ms": 194.40479204058647, "prompt_tokens": 46, "completion_tokens": 57, "total_tokens": 103, "response_chars": 107}
+{"phase": "concurrent_4", "index": 18, "ok": true, "latency_ms": 214.35181610286236, "prompt_tokens": 41, "completion_tokens": 64, "total_tokens": 105, "response_chars": 352}
+{"phase": "concurrent_4", "index": 19, "ok": true, "latency_ms": 213.1642960011959, "prompt_tokens": 44, "completion_tokens": 64, "total_tokens": 108, "response_chars": 119}
+{"phase": "ttft_probe", "index": 0, "ok": true, "ttft_ms": 32.75262750685215, "latency_ms": 94.69504281878471, "stream_chunks": 33}
+{"phase": "ttft_probe", "index": 1, "ok": true, "ttft_ms": 18.589116632938385, "latency_ms": 94.1893644630909, "stream_chunks": 33}
+{"phase": "ttft_probe", "index": 2, "ok": true, "ttft_ms": 17.422065138816833, "latency_ms": 93.58963184058666, "stream_chunks": 33}
+{"phase": "ttft_probe", "index": 3, "ok": true, "ttft_ms": 17.595529556274414, "latency_ms": 93.58962066471577, "stream_chunks": 33}
+{"phase": "ttft_probe", "index": 4, "ok": true, "ttft_ms": 17.757227644324303, "latency_ms": 93.74671801924706, "stream_chunks": 33}

@@ -1,0 +1,1 @@
+{"snapshot": "/data/run01/<cluster_user>/fbbp_agent_vllm_smoke_20260815/app/fbbp-mcp-rag-server/formal_snapshots/fbbp_private_v2026_04", "files": {"raw_records.jsonl": 86564, "protein_cards_v2.jsonl": 1996, "interaction_cards_v2.jsonl": 1996}, "total": 90556}

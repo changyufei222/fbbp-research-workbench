@@ -1,0 +1,46 @@
+{
+  "evaluation_type": "full_snapshot_template_regression",
+  "scope": "Queries are deterministically derived from every formal interaction card; this measures full-snapshot retrieval consistency, not independent human-language generalization.",
+  "embedding": {
+    "provider": "bge_m3",
+    "model": "/data/run01/<cluster_user>/fbbp_agent_vllm_smoke_20260815/models/modelscope_cache/BAAI/bge-m3",
+    "dimension": 1024,
+    "warmup_ms": 157806.39,
+    "warmup_vector_dimension": 1024
+  },
+  "ingest": {
+    "files": {
+      "raw_records.jsonl": 86564,
+      "protein_cards_v2.jsonl": 1996,
+      "interaction_cards_v2.jsonl": 1996
+    },
+    "total": 90556,
+    "elapsed_ms": 450061.1
+  },
+  "metrics_by_strategy": {
+    "dense": {
+      "queries": 1996,
+      "recall_at_5": 0.857214,
+      "mrr_at_5": 0.827789,
+      "mean_retrieval_latency_ms": 10.92
+    },
+    "fts": {
+      "queries": 1996,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "mean_retrieval_latency_ms": 19.27
+    },
+    "weighted_hybrid_fts": {
+      "queries": 1996,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.988727,
+      "mean_retrieval_latency_ms": 91.75
+    },
+    "rrf_hybrid_fts": {
+      "queries": 1996,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "mean_retrieval_latency_ms": 91.53
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"embedding_provider": "bge_m3", "model": "/data/run01/<cluster_user>/fbbp_agent_vllm_smoke_20260815/models/modelscope_cache/BAAI/bge-m3", "embedding_dim": 1024, "vector_count": 3, "returned_dimensions": [1024, 1024, 1024], "norms": [1.000141, 1.0001, 0.999785], "latency_ms": 232984.37, "cuda_available": true, "cuda_device": "NVIDIA GeForce RTX 4090"}

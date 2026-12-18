@@ -1,0 +1,29 @@
+{
+  "evaluation_type": "frozen_bm25_candidate_rerank_replay",
+  "candidate_source": "/data/run01/<cluster_user>/fbbp_agent_vllm_smoke_20260815/runs/paradedb_bm25_formal_5422368/paradedb_bm25_formal_details.jsonl",
+  "backend": "ParadeDB pg_search BM25 -> BAAI/bge-reranker-v2-m3",
+  "queries": 435,
+  "candidate_top_k": 8,
+  "output_top_k": 5,
+  "reranker": {
+    "provider": "flagembedding",
+    "model": "/data/run01/<cluster_user>/fbbp_agent_vllm_smoke_20260815/models/modelscope_cache/BAAI/bge-reranker-v2-m3",
+    "first_query_warmup_ms": 457948.16
+  },
+  "bm25": {
+    "recall_at_5": 0.954023,
+    "mrr_at_5": 0.863065,
+    "mean_latency_ms": 51.68,
+    "p95_latency_ms": 77.25
+  },
+  "bm25_plus_reranker": {
+    "recall_at_5": 0.951724,
+    "mrr_at_5": 0.652375,
+    "mean_latency_ms": 1920.06,
+    "p95_latency_ms": 3368.96
+  },
+  "total_pipeline_latency": {
+    "mean_ms": 1971.74,
+    "p95_ms": 3446.06
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "case": {
+    "research_case_id": "fbbp_vllm_reporter_contract_v1",
+    "query": "Summarize the evidence-backed state of the FBBP serving and execution trace validation.",
+    "execution_trace": {
+      "trace_id": "hpc-vllm-reporter-contract",
+      "stages": [
+        {
+          "name": "retrieve",
+          "status": "completed",
+          "artifact": "evidence_bundle"
+        },
+        {
+          "name": "verify_evidence",
+          "status": "completed",
+          "artifact": "evidence_bundle"
+        },
+        {
+          "name": "report",
+          "status": "running",
+          "artifact": "model_response"
+        }
+      ]
+    },
+    "evidence_bundle": [
+      {
+        "evidence_id": "E1",
+        "source": "FBBP control-plane execution contract",
+        "text": "A research execution trace records the research case, stage status, tool artifacts, and a trace identifier for replay and audit."
+      },
+      {
+        "evidence_id": "E2",
+        "source": "HPC vLLM serving smoke job 5415887",
+        "text": "The OpenAI-compatible Qwen2.5-0.5B service completed 40 of 40 measured requests and 5 of 5 TTFT probes on an NVIDIA RTX 4090."
+      }
+    ]
+  },
+  "model": "qwen2.5-0.5b-instruct",
+  "raw_content": "{ \"answer\": \"The FBBP serving and execution trace validation process involves retrieving evidence from the control-plane execution contract, verifying the evidence using the verify_evidence step, and then reporting the findings in the model_response. The evidence bundle includes the research execution trace and the HPC vLLM serving smoke job 5415887. The evidence bundle is completed in the retrieve step and the report step.\", \"citations\": [{\"evidence_id\": \"E1\", \"support\": \"A research execution trace records the research case, stage status, tool artifacts, and a trace identifier for replay and audit.\"}, {\"evidence_id\": \"E2\", \"support\": \"The OpenAI-compatible Qwen2.5-0.5B service completed 40 of 40 measured requests and 5 of 5 TTFT probes on an NVIDIA RTX 4090.\"}], \"abstain\": false, \"unsupported_claims\": [] }",
+  "parsed_response": {
+    "answer": "The FBBP serving and execution trace validation process involves retrieving evidence from the control-plane execution contract, verifying the evidence using the verify_evidence step, and then reporting the findings in the model_response. The evidence bundle includes the research execution trace and the HPC vLLM serving smoke job 5415887. The evidence bundle is completed in the retrieve step and the report step.",
+    "citations": [
+      {
+        "evidence_id": "E1",
+        "support": "A research execution trace records the research case, stage status, tool artifacts, and a trace identifier for replay and audit."
+      },
+      {
+        "evidence_id": "E2",
+        "support": "The OpenAI-compatible Qwen2.5-0.5B service completed 40 of 40 measured requests and 5 of 5 TTFT probes on an NVIDIA RTX 4090."
+      }
+    ],
+    "abstain": false,
+    "unsupported_claims": []
+  },
+  "parse_error": null,
+  "verification": {
+    "json_parseable": true,
+    "exact_schema": true,
+    "both_evidence_ids_cited": true,
+    "answer_markers_cover_both_ids": false,
+    "unsupported_claims_is_list": true,
+    "request_latency_ms": 63899.61554482579,
+    "passed": false
+  }
+}

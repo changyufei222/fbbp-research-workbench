@@ -1,0 +1,13 @@
+{
+  "evaluation_type": "natural_entity_challenge",
+  "backend": "ParadeDB pg_search BM25",
+  "extension": "pg_search",
+  "document_rows": 90556,
+  "interaction_cards": 1996,
+  "queries": 435,
+  "ingest_and_index_ms": 4940.9,
+  "recall_at_5": 0.954023,
+  "mrr_at_5": 0.863065,
+  "mean_retrieval_latency_ms": 51.68,
+  "p95_retrieval_latency_ms": 77.25
+}

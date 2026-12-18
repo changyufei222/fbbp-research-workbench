@@ -1,0 +1,36 @@
+{
+  "research_case_id": "fbbp_vllm_claim_evidence_contract_v2",
+  "query": "Summarize the evidence-backed state of the FBBP serving and execution trace validation.",
+  "execution_trace": {
+    "trace_id": "hpc-vllm-reporter-contract",
+    "stages": [
+      {
+        "name": "retrieve",
+        "status": "completed",
+        "artifact": "evidence_bundle"
+      },
+      {
+        "name": "verify_evidence",
+        "status": "completed",
+        "artifact": "evidence_bundle"
+      },
+      {
+        "name": "report",
+        "status": "running",
+        "artifact": "model_response"
+      }
+    ]
+  },
+  "evidence_bundle": [
+    {
+      "evidence_id": "E1",
+      "source": "FBBP control-plane execution contract",
+      "text": "A research execution trace records the research case, stage status, tool artifacts, and a trace identifier for replay and audit."
+    },
+    {
+      "evidence_id": "E2",
+      "source": "HPC vLLM serving smoke job 5415887",
+      "text": "The OpenAI-compatible Qwen2.5-0.5B service completed 40 of 40 measured requests and 5 of 5 TTFT probes on an NVIDIA RTX 4090."
+    }
+  ]
+}

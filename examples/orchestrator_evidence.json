@@ -1,0 +1,8 @@
+[
+  {
+    "id": "ev_demo_1",
+    "source": "formal_snapshot.csv",
+    "chunk_id": "interaction_card_0001",
+    "content": "Example evidence fixture for the local orchestrator smoke."
+  }
+]

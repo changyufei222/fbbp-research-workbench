@@ -1,0 +1,46 @@
+{
+  "evaluation_type": "template_grounded_regression",
+  "scope": "Twelve queries are deterministically derived from formal interaction cards; this measures retrieval consistency, not an independent human challenge set.",
+  "embedding": {
+    "provider": "bge_m3",
+    "model": "/data/run01/<cluster_user>/fbbp_agent_vllm_smoke_20260815/models/modelscope_cache/BAAI/bge-m3",
+    "dimension": 1024,
+    "warmup_ms": 132936.12,
+    "warmup_vector_dimension": 1024
+  },
+  "ingest": {
+    "files": {
+      "raw_records.jsonl": 86564,
+      "protein_cards_v2.jsonl": 1996,
+      "interaction_cards_v2.jsonl": 1996
+    },
+    "total": 90556,
+    "elapsed_ms": 449920.29
+  },
+  "metrics_by_strategy": {
+    "dense": {
+      "queries": 12,
+      "recall_at_5": 0.416667,
+      "mrr_at_5": 0.416667,
+      "mean_retrieval_latency_ms": 10.59
+    },
+    "fts": {
+      "queries": 12,
+      "recall_at_5": 0.25,
+      "mrr_at_5": 0.104167,
+      "mean_retrieval_latency_ms": 1886.87
+    },
+    "weighted_hybrid_fts": {
+      "queries": 12,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 0.958333,
+      "mean_retrieval_latency_ms": 1642.22
+    },
+    "rrf_hybrid_fts": {
+      "queries": 12,
+      "recall_at_5": 1.0,
+      "mrr_at_5": 1.0,
+      "mean_retrieval_latency_ms": 1641.1
+    }
+  }
+}

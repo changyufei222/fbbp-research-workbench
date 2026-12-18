@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fbbp.research.v1/execution-trace",
+  "type": "object",
+  "required": ["schema_version", "task_id", "trace_id", "created_at_utc", "status", "plan", "evidence_items", "claims"],
+  "properties": {
+    "schema_version": {"const": "fbbp.research.v1"},
+    "task_id": {"type": "string", "format": "uuid"},
+    "trace_id": {"type": "string", "format": "uuid"},
+    "created_at_utc": {"type": "string"},
+    "status": {"enum": ["planned", "running", "succeeded", "failed", "clarification_required", "abstained", "cancelled", "partial"]},
+    "plan": {"type": "array"},
+    "evidence_items": {"type": "array"},
+    "claims": {"type": "array"}
+  }
+}

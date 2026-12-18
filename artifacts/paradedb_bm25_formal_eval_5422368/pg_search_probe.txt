@@ -1,0 +1,6 @@
+CREATE EXTENSION
+ extversion 
+------------
+ 0.23.5
+(1 row)
+

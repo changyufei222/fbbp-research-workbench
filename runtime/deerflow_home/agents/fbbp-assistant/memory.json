@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-04-30T13:24:39.347699+00:00",
+  "user": {
+    "workContext": {
+      "summary": "route=private_rag; query=筛选 knottin 有实验亲和力 前 2",
+      "updatedAt": "2026-04-30T13:24:39.347699+00:00"
+    },
+    "preferences": {
+      "summary": "",
+      "updatedAt": ""
+    }
+  },
+  "history": {
+    "recentSessions": {
+      "summary": "route=private_rag; query=筛选 knottin 有实验亲和力 前 2",
+      "updatedAt": "2026-04-30T13:24:39.347699+00:00"
+    }
+  },
+  "facts": []
+}

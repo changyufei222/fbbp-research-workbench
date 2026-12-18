@@ -1,0 +1,65 @@
+{
+    "timestamp":  "20260312_162421",
+    "label":  "smoke_test",
+    "deerflow_config":  "<local_path_removed>\\upstream-deerflow\\config.yaml",
+    "deerflow_extensions":  "<local_path_removed>\\upstream-deerflow\\extensions_config.json",
+    "frontend_local_root":  "<local_path_removed>",
+    "wsl_ip":  "172.25.32.199",
+    "endpoint_status":  [
+                            {
+                                "Url":  "http://127.0.0.1:3000/",
+                                "Status":  "ERROR",
+                                "Saved":  ""
+                            },
+                            {
+                                "Url":  "http://127.0.0.1:8001/health",
+                                "Status":  "ERROR",
+                                "Saved":  ""
+                            },
+                            {
+                                "Url":  "http://127.0.0.1:2024/docs",
+                                "Status":  "ERROR",
+                                "Saved":  ""
+                            },
+                            {
+                                "Url":  "http://127.0.0.1:8000/mcp",
+                                "Status":  "ERROR",
+                                "Saved":  ""
+                            }
+                        ],
+    "screenshot_status":  [
+                              {
+                                  "Url":  "http://127.0.0.1:3000/",
+                                  "File":  "frontend_home.png",
+                                  "Captured":  true
+                              },
+                              {
+                                  "Url":  "http://127.0.0.1:2024/docs",
+                                  "File":  "langgraph_docs.png",
+                                  "Captured":  true
+                              },
+                              {
+                                  "Url":  "http://127.0.0.1:8001/docs",
+                                  "File":  "gateway_docs.png",
+                                  "Captured":  true
+                              }
+                          ],
+    "port_status":  [
+                        {
+                            "Port":  3000,
+                            "Open":  false
+                        },
+                        {
+                            "Port":  8000,
+                            "Open":  false
+                        },
+                        {
+                            "Port":  8001,
+                            "Open":  false
+                        },
+                        {
+                            "Port":  2024,
+                            "Open":  false
+                        }
+                    ]
+}

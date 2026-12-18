@@ -1,0 +1,78 @@
+{
+  "service": "fbbp-formal-gateway",
+  "status": "ready",
+  "started_at_utc": "2026-04-20T12:27:52.822759Z",
+  "last_warmup": {
+    "ok": true,
+    "cached": false,
+    "total_ms": 181115.57,
+    "timings_ms": {
+      "embeddings": 131946.03,
+      "routing": 799.78,
+      "reranker": 40975.25,
+      "llm": 7394.47
+    },
+    "steps": [
+      {
+        "name": "embeddings",
+        "status": "ok",
+        "elapsed_ms": 131946.03,
+        "details": {
+          "vector_count": 1,
+          "dimension": 1024,
+          "provider": "bge_m3"
+        }
+      },
+      {
+        "name": "routing",
+        "status": "ok",
+        "elapsed_ms": 799.78,
+        "details": {
+          "route": "protein-centered",
+          "query_center": "protein",
+          "record_type": "jsonl",
+          "has_query_vector": true
+        }
+      },
+      {
+        "name": "reranker",
+        "status": "ok",
+        "elapsed_ms": 40975.25,
+        "details": {
+          "provider": "flagembedding",
+          "result_count": 2,
+          "top_chunk_id": "warmup:1"
+        }
+      },
+      {
+        "name": "llm",
+        "status": "ok",
+        "elapsed_ms": 7394.47,
+        "details": {
+          "model": "DeepSeek-V3.2",
+          "token_field": "max_completion_tokens",
+          "reply_preview": "OK"
+        }
+      }
+    ],
+    "errors": [],
+    "checked_at_utc": "2026-04-20T12:31:14.626240Z",
+    "reason": "startup"
+  },
+  "last_canary": {
+    "ok": true,
+    "query": "knottin scaffold",
+    "top_k": 3,
+    "include_answer": false,
+    "result_count": 3,
+    "latency_ms": 17212.15,
+    "checked_at_utc": "2026-04-20T12:31:31.841472Z",
+    "reason": "startup",
+    "error": null
+  },
+  "last_query": null,
+  "readiness": {
+    "ready": true,
+    "reason": null
+  }
+}

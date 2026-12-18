@@ -1,0 +1,7 @@
+# Runtime dependencies for the CrewAI multi-agent workflow and LangGraph state graph.
+langgraph>=0.2
+langgraph-checkpoint>=2.0
+pyyaml>=6.0
+anyio>=4.0
+mcp>=1.0
+crewai>=1.15,<2.0

@@ -1,0 +1,25 @@
+{
+  "id": "chat-8028a0d310be4cc29079c2591aff81aa",
+  "object": "chat.completion",
+  "created": 1786804568,
+  "model": "qwen2.5-1.5b-instruct",
+  "choices": [
+    {
+      "index": 0,
+      "message": {
+        "role": "assistant",
+        "content": "{\"claims\": [{\"text\": \"The FBBP serving and execution trace validation is supported by the evidence provided.\", \"evidence_ids\": [\"E1\", \"E2\"]}, {\"text\": \"The FBBP serving and execution trace validation is ongoing and has completed 40 out of 40 measured requests and 5 out of 5 TTFT probes.\", \"evidence_ids\": [\"E2\"]}], \"abstain\": false, \"unsupported_claims\": []}",
+        "tool_calls": []
+      },
+      "logprobs": null,
+      "finish_reason": "stop",
+      "stop_reason": null
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 404,
+    "total_tokens": 505,
+    "completion_tokens": 101
+  },
+  "prompt_logprobs": null
+}

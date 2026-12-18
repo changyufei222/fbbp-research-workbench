@@ -1,0 +1,72 @@
+{
+  "case": {
+    "research_case_id": "fbbp_vllm_claim_evidence_contract_v2",
+    "query": "Summarize the evidence-backed state of the FBBP serving and execution trace validation.",
+    "execution_trace": {
+      "trace_id": "hpc-vllm-reporter-contract",
+      "stages": [
+        {
+          "name": "retrieve",
+          "status": "completed",
+          "artifact": "evidence_bundle"
+        },
+        {
+          "name": "verify_evidence",
+          "status": "completed",
+          "artifact": "evidence_bundle"
+        },
+        {
+          "name": "report",
+          "status": "running",
+          "artifact": "model_response"
+        }
+      ]
+    },
+    "evidence_bundle": [
+      {
+        "evidence_id": "E1",
+        "source": "FBBP control-plane execution contract",
+        "text": "A research execution trace records the research case, stage status, tool artifacts, and a trace identifier for replay and audit."
+      },
+      {
+        "evidence_id": "E2",
+        "source": "HPC vLLM serving smoke job 5415887",
+        "text": "The OpenAI-compatible Qwen2.5-0.5B service completed 40 of 40 measured requests and 5 of 5 TTFT probes on an NVIDIA RTX 4090."
+      }
+    ]
+  },
+  "model": "qwen2.5-1.5b-instruct",
+  "raw_content": "{\"claims\": [{\"text\": \"The FBBP serving and execution trace validation is supported by the evidence provided.\", \"evidence_ids\": [\"E1\", \"E2\"]}, {\"text\": \"The FBBP serving and execution trace validation is ongoing and has completed 40 out of 40 measured requests and 5 out of 5 TTFT probes.\", \"evidence_ids\": [\"E2\"]}], \"abstain\": false, \"unsupported_claims\": []}",
+  "parsed_response": {
+    "claims": [
+      {
+        "text": "The FBBP serving and execution trace validation is supported by the evidence provided.",
+        "evidence_ids": [
+          "E1",
+          "E2"
+        ]
+      },
+      {
+        "text": "The FBBP serving and execution trace validation is ongoing and has completed 40 out of 40 measured requests and 5 out of 5 TTFT probes.",
+        "evidence_ids": [
+          "E2"
+        ]
+      }
+    ],
+    "abstain": false,
+    "unsupported_claims": []
+  },
+  "rendered_answer": "The FBBP serving and execution trace validation is supported by the evidence provided. [E1] [E2]\nThe FBBP serving and execution trace validation is ongoing and has completed 40 out of 40 measured requests and 5 out of 5 TTFT probes. [E2]",
+  "parse_error": null,
+  "verification": {
+    "json_parseable": true,
+    "exact_schema": true,
+    "two_claims_returned": true,
+    "every_claim_has_known_evidence": true,
+    "both_evidence_ids_linked": true,
+    "rendered_answer_has_inline_citations": true,
+    "unsupported_claims_is_list": true,
+    "request_latency_ms": 23605.848357081413,
+    "passed": true
+  }
+}

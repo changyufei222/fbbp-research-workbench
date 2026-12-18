@@ -1,0 +1,85 @@
+{
+  "timestamp": "20260418_140627",
+  "label": "fbbp_formal_console",
+  "deerflow_config": "<local_path_removed>\\deerflow-fbtp-research-agent\\generated\\fbtp.config.yaml",
+  "deerflow_extensions": "<local_path_removed>\\deerflow-fbtp-research-agent\\generated\\extensions_config.fbtp.json",
+  "frontend_local_root": "<local_path_removed>",
+  "wsl_ip": "172.25.32.199",
+  "endpoint_status": [
+    {
+      "Url": "http://127.0.0.1:3000/",
+      "Status": 200,
+      "Saved": "127.0.0.1_3000_.txt"
+    },
+    {
+      "Url": "http://127.0.0.1:3000/fbtp",
+      "Status": 200,
+      "Saved": "127.0.0.1_3000_fbtp.txt"
+    },
+    {
+      "Url": "http://127.0.0.1:3000/api/fbtp/dashboard",
+      "Status": 200,
+      "Saved": "127.0.0.1_3000_api_fbtp_dashboard.txt"
+    },
+    {
+      "Url": "http://127.0.0.1:8001/health",
+      "Status": 200,
+      "Saved": "127.0.0.1_8001_health.txt"
+    },
+    {
+      "Url": "http://127.0.0.1:8001/api/fbbp/status",
+      "Status": 200,
+      "Saved": "127.0.0.1_8001_api_fbbp_status.txt"
+    },
+    {
+      "Url": "http://127.0.0.1:2024/docs",
+      "Status": 200,
+      "Saved": "127.0.0.1_2024_docs.txt"
+    },
+    {
+      "Url": "http://127.0.0.1:8000/mcp",
+      "Status": "ERROR",
+      "Saved": ""
+    }
+  ],
+  "screenshot_status": [
+    {
+      "Url": "http://127.0.0.1:3000/",
+      "File": "frontend_home.png",
+      "Captured": true
+    },
+    {
+      "Url": "http://127.0.0.1:3000/fbtp",
+      "File": "fbbp_formal_console.png",
+      "Captured": true
+    },
+    {
+      "Url": "http://127.0.0.1:2024/docs",
+      "File": "langgraph_docs.png",
+      "Captured": true
+    },
+    {
+      "Url": "http://127.0.0.1:8001/docs",
+      "File": "gateway_docs.png",
+      "Captured": true
+    }
+  ],
+  "port_status": [
+    {
+      "Port": 3000,
+      "Open": true
+    },
+    {
+      "Port": 8000,
+      "Open": true
+    },
+    {
+      "Port": 8001,
+      "Open": true
+    },
+    {
+      "Port": 2024,
+      "Open": true
+    }
+  ]
+}

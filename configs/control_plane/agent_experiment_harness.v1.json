@@ -1,0 +1,20 @@
+{
+  "harness_version": "fbbp.agent-experiment-harness.v1",
+  "case_manifest": "../../benchmarks/agent_e2e_real_challenge_v1.jsonl",
+  "baseline": "bge_m3_http_mcp",
+  "experiments": [
+    {
+      "name": "bge_m3_http_mcp",
+      "adapter_mode": "real",
+      "allow_local_fallback": false,
+      "environment": {
+        "EMBEDDING_PROVIDER": "bge_m3",
+        "EMBEDDING_MODEL": "../models/bge-m3-local",
+        "EMBEDDING_DIM": 1024,
+        "FBBP_AGENT_TRANSPORT": "http",
+        "FBBP_MCP_HTTP_URL": "http://127.0.0.1:8011/mcp"
+      },
+      "case_defaults": {"top_k": 5}
+    }
+  ]
+}

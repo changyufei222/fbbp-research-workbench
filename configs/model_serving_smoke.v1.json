@@ -1,0 +1,9 @@
+{
+  "harness": "fbbp.model-serving-smoke.v1",
+  "endpoint_env": "FBBP_MODEL_BASE_URL",
+  "model_env": "FBBP_MODEL_NAME",
+  "default_requests": 20,
+  "default_concurrency": 4,
+  "required_fields": ["status", "successful_requests", "failure_rate", "latency_ms.p50", "latency_ms.p95"],
+  "gpu_backends": ["vllm", "sglang"]
+}

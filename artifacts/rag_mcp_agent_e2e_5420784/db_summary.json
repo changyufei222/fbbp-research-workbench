@@ -1,0 +1,1 @@
+{"row_count": 90556, "record_types": [{"record_type": "jsonl", "count": 90556}], "indexes": ["rag_documents_bge_m3_embedding_hnsw_idx", "rag_documents_bge_m3_fts_idx", "rag_documents_bge_m3_pkey", "rag_documents_bge_m3_source_chunk_id_uniq"]}

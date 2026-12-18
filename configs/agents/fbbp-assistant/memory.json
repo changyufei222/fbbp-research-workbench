@@ -1,0 +1,21 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2026-08-23T11:06:22.270022+00:00",
+  "user": {
+    "workContext": {
+      "summary": "route=report_generation; report=report.json; status=completed",
+      "updatedAt": "2026-08-23T11:06:22.269970+00:00"
+    },
+    "preferences": {
+      "summary": "",
+      "updatedAt": ""
+    }
+  },
+  "history": {
+    "recentSessions": {
+      "summary": "route=report_generation; report=report.json; status=completed",
+      "updatedAt": "2026-08-23T11:06:22.269972+00:00"
+    }
+  },
+  "facts": []
+}
